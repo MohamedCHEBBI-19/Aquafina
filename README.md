@@ -1,4 +1,4 @@
-# Aquafina
+# Aquafina(unfinished ya rayen sob el code)
  Predictive Water Logistics Engine (PWLE) 💧🚜
 
 The **Predictive Water Logistics Engine (PWLE)** is an edge-cloud hybrid IoT infrastructure designed to autonomously manage agricultural water supply chains. By synthesizing micro-climate weather forecasts, real-time localized soil telemetry, and crop-specific evapotranspiration models, the PWLE employs advanced machine learning algorithms to optimize water distribution across large-scale agricultural operations.
